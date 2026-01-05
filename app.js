@@ -405,4 +405,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
   });
+  const handlePurchase = () => {
+    console.log("hello");
+  };
 });
