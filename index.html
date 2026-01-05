@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Git & GitHub Mastery | 10-Day Intensive Course</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <div class="logo-icon">
+              <i class="fab fa-git-alt"></i>
+            </div>
+            <div class="logo-text">
+              <h1>Git & GitHub Mastery</h1>
+              <p>10-Day Intensive Course</p>
+            </div>
+          </div>
+          <div class="course-meta">
+            <div class="meta-item">
+              <div class="meta-icon">
+                <i class="far fa-calendar-alt"></i>
+              </div>
+              <div class="meta-text">10 Days</div>
+              <div class="meta-subtext">Intensive</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">
+                <i class="far fa-clock"></i>
+              </div>
+              <div class="meta-text">1 Hour/Day</div>
+              <div class="meta-subtext">Live Sessions</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">
+                <i class="fas fa-user-graduate"></i>
+              </div>
+              <div class="meta-text">Saroj</div>
+              <div class="meta-subtext">Instructor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h2>Master Version Control & Collaboration</h2>
+            <p>
+              From local Git operations to advanced GitHub workflows. Build your
+              developer portfolio with real-world projects.
+            </p>
+
+            <div class="progress-container">
+              <div class="progress-header">
+                <div class="progress-label">Course Progress</div>
+                <div class="progress-value">
+                  Day <span id="currentDay">1</span> of 10
+                </div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <div class="progress-days">
+                <div class="day-marker active">Day 1</div>
+                <div class="day-marker">Day 2</div>
+                <div class="day-marker">Day 3</div>
+                <div class="day-marker">Day 4</div>
+                <div class="day-marker">Day 5</div>
+                <div class="day-marker">Day 6</div>
+                <div class="day-marker">Day 7</div>
+                <div class="day-marker">Day 8</div>
+                <div class="day-marker">Day 9</div>
+                <div class="day-marker">Day 10</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="syllabus">
+        <div class="container">
+          <div class="tabs-container">
+            <div class="tabs">
+              <button class="tab-btn active" data-phase="phase1">
+                <i class="fas fa-code-branch"></i>
+                Phase 1: Mastering Git
+              </button>
+              <button class="tab-btn" data-phase="phase2">
+                <i class="fas fa-users"></i>
+                Phase 2: GitHub & Collaboration
+              </button>
+            </div>
+          </div>
+
+          <div id="phase1" class="phase-content active">
+            <div class="phase-header">
+              <h2 class="phase-title">Master Git Fundamentals</h2>
+              <p class="phase-description">
+                Build a solid foundation with local version control before
+                moving to collaboration
+              </p>
+            </div>
+
+            <div class="day-container">
+              <!-- Day cards for phase 1 -->
+              <div class="day-card" data-day="1">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 1</div>
+                    <h3 class="day-title">The Right Mental Model</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>
+                      <span class="tag enhanced">ENHANCED</span> Real-world pain
+                      points:
+                      <ul>
+                        <li>"Ever lost code and had to start over?"</li>
+                        <li>
+                          "Team members overwriting each other's changes?"
+                        </li>
+                        <li>Before/After Git comparison</li>
+                      </ul>
+                    </li>
+                    <li>Course introduction & expectations</li>
+                    <li>Two key principles for IT journey</li>
+                    <li>What is Version Control? (History & Why Git?)</li>
+                    <li>Live demo: Professional Git workflow</li>
+                    <li>
+                      The Three States of Git (Working Directory, Staging Area,
+                      Repository)
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Git analogies:
+                      <ul>
+                        <li>Commits = Save points in video games</li>
+                        <li>Branches = Parallel universes</li>
+                        <li>Staging = Packing your luggage</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Interactive Git
+                      visualization exercise
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="2">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 2</div>
+                    <h3 class="day-title">Getting Things Ready</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>Official documentation & resources</li>
+                    <li>Installation & verification (live lab)</li>
+                    <li>Git configuration: local vs global</li>
+                    <li>Essential VS Code extensions for Git</li>
+                    <li>
+                      First time setup:
+                      <span class="command">git config --global user.*</span>
+                    </li>
+                    <li>
+                      Testing setup with
+                      <span class="command">git --version</span> &
+                      <span class="command">git config --list</span>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Common setup errors &
+                      troubleshooting
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> End-of-day quiz:
+                      Installation & configuration
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="3">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 3</div>
+                    <h3 class="day-title">Core Git Workflow</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>
+                      Initialization: <span class="command">git init</span> vs
+                      <span class="command">git clone</span>
+                    </li>
+                    <li>The basic cycle: status → add → commit</li>
+                    <li>Writing good commit messages</li>
+                    <li>
+                      <span class="tag new">NEW</span> .gitignore patterns:
+                      <ul>
+                        <li>Why ignore files?</li>
+                        <li>Common patterns (node_modules, .env, etc.)</li>
+                        <li>Global .gitignore setup</li>
+                      </ul>
+                    </li>
+                    <li>
+                      Viewing history: <span class="command">git log</span> with
+                      flags (--oneline, --graph, --stat)
+                    </li>
+                    <li>
+                      Getting help:
+                      <span class="command">git help &lt;command&gt;</span>
+                    </li>
+                    <li>
+                      <span class="tag enhanced">ENHANCED</span> Hands-on commit
+                      practice with feedback
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Weekly project #1:
+                      Individual portfolio setup
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="4">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 4</div>
+                    <h3 class="day-title">Working with Changes</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>Review: add/commit/status workflow</li>
+                    <li>
+                      <span class="tag new">NEW</span> Comparing changes:
+                      <ul>
+                        <li>
+                          <span class="command">git diff</span> (unstaged
+                          changes)
+                        </li>
+                        <li>
+                          <span class="command">git diff --staged</span> (staged
+                          changes)
+                        </li>
+                        <li>
+                          <span class="command">git diff HEAD~2</span> (compare
+                          with older commits)
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag enhanced">ENHANCED</span> Undoing
+                      changes:
+                      <ul>
+                        <li>
+                          <span class="command">git restore &lt;file&gt;</span>
+                          (discard unstaged changes)
+                        </li>
+                        <li>
+                          <span class="command"
+                            >git checkout -- &lt;file&gt;</span
+                          >
+                          (alternative)
+                        </li>
+                        <li>
+                          <span class="command">git stash</span> (temporarily
+                          save changes)
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Common mistake &
+                      recovery:
+                      <ul>
+                        <li>"I committed to wrong branch"</li>
+                        <li>"I want to undo my last commit"</li>
+                        <li>
+                          <span class="command">git reset --soft HEAD~1</span>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>The "Add Early, Add Often" principle</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="5">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 5</div>
+                    <h3 class="day-title">Branching & Merging</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>Visualizing branches (web tools)</li>
+                    <li>Understanding HEAD & commit references</li>
+                    <li>
+                      <span class="tag enhanced">ENHANCED</span> Modern branch
+                      commands:
+                      <ul>
+                        <li>
+                          <span class="command">git switch &lt;branch&gt;</span>
+                          <span class="tag new">NEW</span>
+                        </li>
+                        <li>
+                          <span class="command"
+                            >git checkout &lt;branch&gt;</span
+                          >
+                          (traditional)
+                        </li>
+                        <li>
+                          <span class="command">git branch &lt;name&gt;</span>
+                          (create)
+                        </li>
+                        <li>
+                          <span class="command"
+                            >git branch -d &lt;name&gt;</span
+                          >
+                          (delete)
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      Basic merging: <span class="command">git merge</span>
+                    </li>
+                    <li>Fast-forward vs three-way merges</li>
+                    <li>
+                      <span class="tag new">NEW</span> Introduction to merge
+                      conflicts:
+                      <ul>
+                        <li>What causes conflicts?</li>
+                        <li>Basic conflict markers</li>
+                        <li>Preview of Day 8 deep dive</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Git workflows overview:
+                      <ul>
+                        <li>Gitflow (mentioned)</li>
+                        <li>GitHub Flow (brief)</li>
+                        <li>Trunk-based development (concept)</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Interactive branching
+                      diagram exercise
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="phase2" class="phase-content">
+            <div class="phase-header">
+              <h2 class="phase-title">Collaboration with GitHub</h2>
+              <p class="phase-description">
+                Work with teams, contribute to open source, and build your
+                developer portfolio
+              </p>
+            </div>
+
+            <div class="day-container">
+              <!-- Day cards for phase 2 -->
+              <div class="day-card" data-day="6">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 6</div>
+                    <h3 class="day-title">GitHub Fundamentals</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>GitHub account setup & verification</li>
+                    <li>SSH vs HTTPS authentication</li>
+                    <li>Creating your first repository</li>
+                    <li>Remote concepts: origin, upstream</li>
+                    <li>
+                      Pushing:
+                      <span class="command">git push -u origin main</span>
+                    </li>
+                    <li>Pulling: <span class="command">git pull</span></li>
+                    <li>Repository visibility: public vs private</li>
+                    <li>
+                      <span class="tag new">NEW</span> README.md best practices
+                      (moved earlier from Day 9):
+                      <ul>
+                        <li>Structure & formatting</li>
+                        <li>Badges & visuals</li>
+                        <li>Documentation essentials</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> GitHub Issues basics:
+                      <ul>
+                        <li>Creating issues</li>
+                        <li>Labels & milestones</li>
+                        <li>Issue templates</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Common error: "Push was
+                      rejected" & solutions
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="7">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 7</div>
+                    <h3 class="day-title">Team Collaboration</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>
+                      <span class="tag enhanced">ENHANCED</span> with Pull
+                      Requests:
+                    </li>
+                    <li>Joining an organization</li>
+                    <li>Cloning team repositories</li>
+                    <li>Branch strategy for features</li>
+                    <li>
+                      The Pull Request workflow:
+                      <ul>
+                        <li>Push to feature branch</li>
+                        <li>Create PR on GitHub</li>
+                        <li>Code review concepts</li>
+                        <li>
+                          Merge via GitHub
+                          <span class="tag new">NEW CONTENT</span>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Rebasing overview:
+                      <ul>
+                        <li>
+                          <span class="command">git rebase</span> vs
+                          <span class="command">git merge</span>
+                        </li>
+                        <li>When to use each</li>
+                        <li>Interactive rebase (concept only)</li>
+                      </ul>
+                    </li>
+                    <li>
+                      Tagging releases: <span class="command">git tag</span>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Weekly project #2: Team
+                      collaboration simulation
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="8">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 8</div>
+                    <h3 class="day-title">
+                      Conflict Resolution & Advanced Scenarios
+                    </h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>Structured group project (4-person teams):</li>
+                    <li>Shared repository setup</li>
+                    <li>Parallel feature development</li>
+                    <li>
+                      <span class="tag planned">ENHANCED</span> Deep dive on
+                      conflict resolution:
+                      <ul>
+                        <li>Same file, different branches</li>
+                        <li>Understanding conflict markers</li>
+                        <li>
+                          Resolving step-by-step:
+                          <ol>
+                            <li>
+                              <span class="command">git merge --abort</span>
+                            </li>
+                            <li>Edit conflicting files</li>
+                            <li>
+                              <span class="command">git add</span> resolved
+                              files
+                            </li>
+                            <li>
+                              <span class="command">git commit</span> to
+                              complete merge
+                            </li>
+                          </ol>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Advanced troubleshooting:
+                      <ul>
+                        <li>Recovering deleted commits</li>
+                        <li>
+                          <span class="command">git reflog</span> (safety net)
+                        </li>
+                        <li>Detached HEAD state & recovery</li>
+                      </ul>
+                    </li>
+                    <li>Best practices for avoiding conflicts</li>
+                    <li>
+                      <span class="tag new">NEW</span> Git hooks (awareness):
+                      <ul>
+                        <li>What are hooks?</li>
+                        <li>Common uses (pre-commit, pre-push)</li>
+                        <li>Example: Auto-formatting code</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Submodules/subtrees
+                      (brief mention)
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="9">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 9</div>
+                    <h3 class="day-title">Open Source Contribution</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>Finding projects to contribute to</li>
+                    <li>
+                      The Fork & Pull Request model:
+                      <ul>
+                        <li>Fork a repository</li>
+                        <li>Clone your fork</li>
+                        <li>Add upstream remote</li>
+                        <li>Create feature branch</li>
+                        <li>Push and open PR</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Good first issues:
+                      <ul>
+                        <li>How to find beginner-friendly issues</li>
+                        <li>Reading contribution guidelines</li>
+                        <li>Community etiquette</li>
+                      </ul>
+                    </li>
+                    <li>Building your GitHub profile as a portfolio</li>
+                    <li>
+                      <span class="tag new">NEW</span> Code review practice
+                      session
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Capstone project kick-off
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="day-card" data-day="10">
+                <div class="day-header">
+                  <div>
+                    <div class="day-number">DAY 10</div>
+                    <h3 class="day-title">Deployment & Career Path</h3>
+                  </div>
+                  <div class="day-icon">
+                    <i class="fas fa-chevron-down"></i>
+                  </div>
+                </div>
+                <div class="day-content">
+                  <ul>
+                    <li>GitHub Pages: Free static hosting</li>
+                    <li>Deploy your portfolio/CV website</li>
+                    <li>
+                      <span class="tag enhanced">ENHANCED</span> GitHub in the
+                      professional world:
+                      <ul>
+                        <li>How employers use GitHub profiles</li>
+                        <li>Contribution graph & green squares</li>
+                        <li>Bad practices to avoid</li>
+                        <li>
+                          <span class="tag new">NEW</span> Git in job
+                          interviews:
+                          <ul>
+                            <li>Common interview questions</li>
+                            <li>Whiteboard Git scenarios</li>
+                            <li>What employers look for</li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>Capstone project presentations & feedback</li>
+                    <li>Building a positive digital presence</li>
+                    <li>
+                      <span class="tag new">NEW</span> Next steps roadmap:
+                      <ul>
+                        <li>Advanced Git (bisect, cherry-pick)</li>
+                        <li>GitHub Actions/CI/CD</li>
+                        <li>GitOps concepts</li>
+                        <li>Other platforms (GitLab, Bitbucket)</li>
+                      </ul>
+                    </li>
+                    <li>
+                      <span class="tag new">NEW</span> Course completion:
+                      Certificates & next cohort info
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Add this after the syllabus section and before the CTA section -->
+      <section class="assessment-section">
+        <div class="container">
+          <div class="assessment-content">
+            <h2 class="assessment-title">Course Assessment Structure</h2>
+            <div class="assessment-grid">
+              <div class="assessment-card">
+                <div class="assessment-icon">
+                  <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3>Daily Quizzes</h3>
+                <p>
+                  Short multiple-choice questions at the end of each day to
+                  reinforce learning.
+                </p>
+              </div>
+              <div class="assessment-card">
+                <div class="assessment-icon">
+                  <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3>Weekly Projects</h3>
+                <p>
+                  Practical projects: Individual portfolio (Week 1) and team
+                  collaboration (Week 2).
+                </p>
+              </div>
+              <div class="assessment-card">
+                <div class="assessment-icon">
+                  <i class="fas fa-trophy"></i>
+                </div>
+                <h3>Capstone Project</h3>
+                <p>
+                  Final project using all Git/GitHub concepts learned throughout
+                  the course.
+                </p>
+              </div>
+              <div class="assessment-card">
+                <div class="assessment-icon">
+                  <i class="fas fa-code-review"></i>
+                </div>
+                <h3>Code Reviews</h3>
+                <p>
+                  Peer code review sessions to practice giving and receiving
+                  constructive feedback.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-content">
+            <h2 class="cta-title">Ready to Master Git & GitHub?</h2>
+            <p class="cta-description">
+              Join this comprehensive 10-day course and transform your version
+              control skills. Build real projects, collaborate with peers, and
+              create a portfolio that stands out to employers.
+            </p>
+            <button class="cta-button" id="enrollBtn">
+              <i class="fas fa-rocket"></i>
+              Enroll Now
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="instructor-badge">
+            <div class="instructor-avatar">S</div>
+            <div>
+              <div>Created by Saroj</div>
+              <div class="copyright">Software Developer</div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="" class="social-link">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i class="fas fa-globe"></i>
+            </a>
+          </div>
+          <div class="copyright">
+            &copy; 2023 Git & GitHub Mastery Course. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
