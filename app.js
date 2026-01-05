@@ -408,4 +408,13 @@ document.addEventListener("DOMContentLoaded", function () {
   const handlePurchase = () => {
     console.log("hello");
   };
+  const handlesale = () => {
+    console.log("hello");
+  };
+  const handlegit = () => {
+    console.log("hello");
+  };
+  const handlegithub = () => {
+    console.log("hello");
+  };
 });
