@@ -1,6 +1,6 @@
 class ServerContrroller {
   static submitForm = () => {
-    console.log("data");
+    console.log("Gaurav is very hancy boy.");
   };
 }
 export default ServerContrroller;
