@@ -94,7 +94,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Find and open the corresponding day card
       const targetCard = document.querySelector(
-        `.day-card[data-day="${dayNum}"]`
+        `.day-card[data-day="${dayNum}"]`,
       );
       if (targetCard) {
         targetCard.classList.add("active");
@@ -333,7 +333,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (e.target.id === "continueLearning") {
         // Scroll to current day
         const targetCard = document.querySelector(
-          `.day-card[data-day="${currentDay}"]`
+          `.day-card[data-day="${currentDay}"]`,
         );
         if (targetCard) {
           targetCard.classList.add("active");
@@ -360,7 +360,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Open the current day card
     const currentDayCard = document.querySelector(
-      `.day-card[data-day="${currentDay}"]`
+      `.day-card[data-day="${currentDay}"]`,
     );
     if (currentDayCard) {
       currentDayCard.classList.add("active");
@@ -398,13 +398,14 @@ document.addEventListener("DOMContentLoaded", function () {
     ) {
       e.preventDefault();
       const currentCard = document.querySelector(
-        `.day-card[data-day="${currentDay}"]`
+        `.day-card[data-day="${currentDay}"]`,
       );
       if (currentCard) {
         currentCard.querySelector(".day-header").click();
       }
     }
   });
+
   const handlePurchase = () => {
     console.log("hello");
   };
@@ -418,3 +419,7 @@ document.addEventListener("DOMContentLoaded", function () {
     console.log("hello");
   };
 });
+
+const addTwoNumber = (a, b) => {
+  return a + b;
+};
