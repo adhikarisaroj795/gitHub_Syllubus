@@ -1,6 +1,6 @@
 class ServerContrroller {
   static submitForm = () => {
-    console.log("Gaurav is very hancy boy.");
+    console.log("Hey yo! What's up ? All good?");
   };
 }
 
